@@ -1,0 +1,1004 @@
+{
+  "best_selling_products": [
+    {
+      "id": 1,
+      "name": "CHIA SEEDS PREMIUM QUALITY",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 12.99,
+      "image_url": "https://example.com/images/chia_seeds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 2,
+      "name": "THAI PEANUTS ROASTED",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 8.99,
+      "image_url": "https://example.com/images/thai_peanuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 3,
+      "name": "ROASTED SALTED MIXED NUTS",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 15.99,
+      "image_url": "https://example.com/images/mixed_nuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 4,
+      "name": "Dual Chandra Bhar's Tal",
+      "brand": "Green crab Pion®",
+      "weight_options": ["1KG", "2KG"],
+      "default_weight": "1KG",
+      "price": 22.5,
+      "image_url": "https://example.com/images/dual_chandra.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 5,
+      "name": "Honey Pig & Boytun 75°F",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.75,
+      "image_url": "https://example.com/images/honey_pig.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 6,
+      "name": "Golden Raisin/ Golden Kismis",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 9.99,
+      "image_url": "https://example.com/images/golden_raisin.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 7,
+      "name": "Orange Apricot",
+      "brand": "Green crab Pion®",
+      "weight_options": ["250gm", "500gm", "1KG"],
+      "default_weight": "250gm",
+      "price": 14.25,
+      "image_url": "https://example.com/images/orange_apricot.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 8,
+      "name": "Organic Quinoa Seeds",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 13.5,
+      "image_url": "https://example.com/images/quinoa_seeds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 9,
+      "name": "Premium Almonds",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.99,
+      "image_url": "https://example.com/images/premium_almonds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 10,
+      "name": "Cashew Nuts W320",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 24.75,
+      "image_url": "https://example.com/images/cashew_nuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 11,
+      "name": "Pumpkin Seeds",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 10.25,
+      "image_url": "https://example.com/images/pumpkin_seeds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 12,
+      "name": "Sunflower Seeds",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 8.5,
+      "image_url": "https://example.com/images/sunflower_seeds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 13,
+      "name": "Walnut Halves",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.99,
+      "image_url": "https://example.com/images/walnut_halves.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 14,
+      "name": "Pistachio Kernels",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 26.5,
+      "image_url": "https://example.com/images/pistachio_kernels.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 15,
+      "name": "Dried Cranberries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 11.75,
+      "image_url": "https://example.com/images/dried_cranberries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 16,
+      "name": "Macadamia Nuts",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 29.99,
+      "image_url": "https://example.com/images/macadamia_nuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 17,
+      "name": "Brazil Nuts",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.25,
+      "image_url": "https://example.com/images/brazil_nuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 18,
+      "name": "Hazelnuts",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 16.75,
+      "image_url": "https://example.com/images/hazelnuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 19,
+      "name": "Pine Nuts",
+      "brand": "Green crab Pion®",
+      "weight_options": ["250gm", "500gm", "1KG"],
+      "default_weight": "250gm",
+      "price": 32.5,
+      "image_url": "https://example.com/images/pine_nuts.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 20,
+      "name": "Flax Seeds",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 9.25,
+      "image_url": "https://example.com/images/flax_seeds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 21,
+      "name": "Sesame Seeds",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 7.99,
+      "image_url": "https://example.com/images/sesame_seeds.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 22,
+      "name": "Dried Figs",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 15.5,
+      "image_url": "https://example.com/images/dried_figs.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 23,
+      "name": "Dried Mango",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 14.75,
+      "image_url": "https://example.com/images/dried_mango.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 24,
+      "name": "Dried Pineapple",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 13.25,
+      "image_url": "https://example.com/images/dried_pineapple.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 25,
+      "name": "Dried Papaya",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 12.5,
+      "image_url": "https://example.com/images/dried_papaya.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 26,
+      "name": "Dried Banana Chips",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 9.99,
+      "image_url": "https://example.com/images/banana_chips.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 27,
+      "name": "Coconut Flakes",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 8.75,
+      "image_url": "https://example.com/images/coconut_flakes.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 28,
+      "name": "Dried Blueberries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 17.25,
+      "image_url": "https://example.com/images/dried_blueberries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 29,
+      "name": "Dried Cherries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.5,
+      "image_url": "https://example.com/images/dried_cherries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 30,
+      "name": "Dried Prunes",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 11.25,
+      "image_url": "https://example.com/images/dried_prunes.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 31,
+      "name": "Dried Dates",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 12.99,
+      "image_url": "https://example.com/images/dried_dates.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 32,
+      "name": "Dried Apricots",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 14.5,
+      "image_url": "https://example.com/images/dried_apricots.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 33,
+      "name": "Dried Peaches",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 13.75,
+      "image_url": "https://example.com/images/dried_peaches.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 34,
+      "name": "Dried Pears",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 12.25,
+      "image_url": "https://example.com/images/dried_pears.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 35,
+      "name": "Dried Apples",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 10.99,
+      "image_url": "https://example.com/images/dried_apples.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 36,
+      "name": "Dried Strawberries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.75,
+      "image_url": "https://example.com/images/dried_strawberries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 37,
+      "name": "Dried Raspberries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.25,
+      "image_url": "https://example.com/images/dried_raspberries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 38,
+      "name": "Dried Blackberries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.99,
+      "image_url": "https://example.com/images/dried_blackberries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 39,
+      "name": "Dried Goji Berries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 22.5,
+      "image_url": "https://example.com/images/goji_berries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 40,
+      "name": "Dried Mulberries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 16.75,
+      "image_url": "https://example.com/images/dried_mulberries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 41,
+      "name": "Dried Currants",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 11.5,
+      "image_url": "https://example.com/images/dried_currants.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 42,
+      "name": "Dried Zante Currants",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 12.25,
+      "image_url": "https://example.com/images/zante_currants.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 43,
+      "name": "Dried Tart Cherries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.99,
+      "image_url": "https://example.com/images/tart_cherries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 44,
+      "name": "Dried Sweet Cherries",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.5,
+      "image_url": "https://example.com/images/sweet_cherries.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 45,
+      "name": "Dried Plums",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 10.75,
+      "image_url": "https://example.com/images/dried_plums.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 46,
+      "name": "Dried Persimmons",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 15.25,
+      "image_url": "https://example.com/images/dried_persimmons.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 47,
+      "name": "Dried Kiwi",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 17.99,
+      "image_url": "https://example.com/images/dried_kiwi.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 48,
+      "name": "Dried Passion Fruit",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 23.5,
+      "image_url": "https://example.com/images/dried_passion_fruit.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 49,
+      "name": "Dried Guava",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 14.25,
+      "image_url": "https://example.com/images/dried_guava.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 50,
+      "name": "Dried Jackfruit",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 16.99,
+      "image_url": "https://example.com/images/dried_jackfruit.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 51,
+      "name": "Dried Lychee",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.25,
+      "image_url": "https://example.com/images/dried_lychee.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 52,
+      "name": "Dried Longan",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 15.99,
+      "image_url": "https://example.com/images/dried_longan.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 53,
+      "name": "Dried Rambutan",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.75,
+      "image_url": "https://example.com/images/dried_rambutan.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 54,
+      "name": "Dried Starfruit",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.5,
+      "image_url": "https://example.com/images/dried_starfruit.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 55,
+      "name": "Dried Dragon Fruit",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 24.99,
+      "image_url": "https://example.com/images/dried_dragon_fruit.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 56,
+      "name": "Dried Pomegranate",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 22.25,
+      "image_url": "https://example.com/images/dried_pomegranate.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 57,
+      "name": "Dried Acai Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 26.75,
+      "image_url": "https://example.com/images/dried_acai_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 58,
+      "name": "Dried Elderberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.99,
+      "image_url": "https://example.com/images/dried_elderberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 59,
+      "name": "Dried Boysenberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.75,
+      "image_url": "https://example.com/images/dried_boysenberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 60,
+      "name": "Dried Huckleberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 23.25,
+      "image_url": "https://example.com/images/dried_huckleberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 61,
+      "name": "Dried Lingonberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.5,
+      "image_url": "https://example.com/images/dried_lingonberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 62,
+      "name": "Dried Barberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 17.25,
+      "image_url": "https://example.com/images/dried_barberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 63,
+      "name": "Dried Juniper Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.99,
+      "image_url": "https://example.com/images/dried_juniper_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 64,
+      "name": "Dried Sea Buckthorn",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 25.5,
+      "image_url": "https://example.com/images/dried_sea_buckthorn.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 65,
+      "name": "Dried Cloudberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 27.75,
+      "image_url": "https://example.com/images/dried_cloudberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 66,
+      "name": "Dried Salmonberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 24.25,
+      "image_url": "https://example.com/images/dried_salmonberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 67,
+      "name": "Dried Serviceberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.75,
+      "image_url": "https://example.com/images/dried_serviceberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 68,
+      "name": "Dried Chokeberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.25,
+      "image_url": "https://example.com/images/dried_chokeberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 69,
+      "name": "Dried Hawthorn Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 16.5,
+      "image_url": "https://example.com/images/dried_hawthorn_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 70,
+      "name": "Dried Rowanberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.25,
+      "image_url": "https://example.com/images/dried_rowanberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 71,
+      "name": "Dried Saskatoon Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.99,
+      "image_url": "https://example.com/images/dried_saskatoon_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 72,
+      "name": "Dried Bilberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 23.75,
+      "image_url": "https://example.com/images/dried_bilberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 73,
+      "name": "Dried Bearberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.25,
+      "image_url": "https://example.com/images/dried_bearberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 74,
+      "name": "Dried Partridgeberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 22.99,
+      "image_url": "https://example.com/images/dried_partridgeberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 75,
+      "name": "Dried Snowberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.5,
+      "image_url": "https://example.com/images/dried_snowberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 76,
+      "name": "Dried Wintergreen Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.75,
+      "image_url": "https://example.com/images/dried_wintergreen_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 77,
+      "name": "Dried Sparkleberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.25,
+      "image_url": "https://example.com/images/dried_sparkleberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 78,
+      "name": "Dried Farkleberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 17.99,
+      "image_url": "https://example.com/images/dried_farkleberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 79,
+      "name": "Dried Honeysuckle Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.5,
+      "image_url": "https://example.com/images/dried_honeysuckle_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 80,
+      "name": "Dried Nannyberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.75,
+      "image_url": "https://example.com/images/dried_nannyberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 81,
+      "name": "Dried Buffaloberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 22.25,
+      "image_url": "https://example.com/images/dried_buffaloberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 82,
+      "name": "Dried Silverberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.5,
+      "image_url": "https://example.com/images/dried_silverberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 83,
+      "name": "Dried Tangleberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.99,
+      "image_url": "https://example.com/images/dried_tangleberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 84,
+      "name": "Dried Whortleberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 23.5,
+      "image_url": "https://example.com/images/dried_whortleberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 85,
+      "name": "Dried Deerberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.75,
+      "image_url": "https://example.com/images/dried_deerberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 86,
+      "name": "Dried Salal Berry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.25,
+      "image_url": "https://example.com/images/dried_salal_berry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 87,
+      "name": "Dried Soapberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 17.99,
+      "image_url": "https://example.com/images/dried_soapberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 88,
+      "name": "Dried Sugarberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.75,
+      "image_url": "https://example.com/images/dried_sugarberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 89,
+      "name": "Dried Thimbleberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.25,
+      "image_url": "https://example.com/images/dried_thimbleberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 90,
+      "name": "Dried Wineberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 22.99,
+      "image_url": "https://example.com/images/dried_wineberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 91,
+      "name": "Dried Youngberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.5,
+      "image_url": "https://example.com/images/dried_youngberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 92,
+      "name": "Dried Marionberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 23.75,
+      "image_url": "https://example.com/images/dried_marionberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 93,
+      "name": "Dried Olallieberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 24.25,
+      "image_url": "https://example.com/images/dried_olallieberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 94,
+      "name": "Dried Loganberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 21.99,
+      "image_url": "https://example.com/images/dried_loganberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 95,
+      "name": "Dried Tayberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 22.5,
+      "image_url": "https://example.com/images/dried_tayberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 96,
+      "name": "Dried Boysenberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 19.75,
+      "image_url": "https://example.com/images/dried_boysenberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 97,
+      "name": "Dried Dewberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 18.25,
+      "image_url": "https://example.com/images/dried_dewberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 98,
+      "name": "Dried Cloudberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 27.75,
+      "image_url": "https://example.com/images/dried_cloudberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 99,
+      "name": "Dried Salmonberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 24.25,
+      "image_url": "https://example.com/images/dried_salmonberry.jpg",
+      "in_stock": true
+    },
+    {
+      "id": 100,
+      "name": "Dried Serviceberry",
+      "brand": "Green crab Pion®",
+      "weight_options": ["500gm", "1KG", "2KG"],
+      "default_weight": "500gm",
+      "price": 20.75,
+      "image_url": "https://example.com/images/dried_serviceberry.jpg",
+      "in_stock": true
+    }
+  ]
+}
